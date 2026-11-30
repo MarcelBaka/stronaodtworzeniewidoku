@@ -1,0 +1,37 @@
+body{
+    background-color: #faf4ec;
+    text-align: center;
+    margin: 0;
+}
+
+header{
+    background-color: #4a2c1a;
+    text-align: center;
+    color: #f5d9a8;
+    padding: 20px;
+    height: 200px;
+    width: auto;
+    font-family: serif;
+}
+.menutekstmaly{ 
+    margin: 60px 10px;
+}
+.onas, article{
+    text-align: center;
+    height: auto;
+    width: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    h2 {
+    color: #a0522d;
+    }
+}
+
+#kawa{
+    border: 5px solid #c39785;
+    border-radius: 14px;
+}
+
+.malepodlogi{
+    color: #a0522d;
+
+}
