@@ -1,37 +1,223 @@
 body{
-    background-color: #faf4ec;
+    background-color: #f7efe5;
     text-align: center;
     margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 header{
-    background-color: #4a2c1a;
+    background-color: #3b2214;
     text-align: center;
-    color: #f5d9a8;
+    color: #f0cfa0;
     padding: 20px;
     height: 200px;
     width: auto;
     font-family: serif;
 }
+
+header h2{
+    font-style: italic;
+    font-weight: normal;
+    font-size: 16px;
+}
+
 .menutekstmaly{ 
     margin: 60px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
 }
-.onas, article{
+
+main{
+    width: 650px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.onas, article, section{
     text-align: center;
     height: auto;
     width: auto;
     font-family: Arial, Helvetica, sans-serif;
-    h2 {
-    color: #a0522d;
-    }
+    margin-bottom: 30px;
 }
 
-#kawa{
-    border: 5px solid #c39785;
-    border-radius: 14px;
+.onas h2, article h2, section h2{
+    color: #b5582e;
+    text-align: left;
+    margin-bottom: 0;
+    font-family: serif;
 }
 
 .malepodlogi{
-    color: #a0522d;
+    color: #b5582e;
+    text-align: left;
+    margin-top: -5px;
+}
 
+.tekstlewy{
+    text-align: left;
+}
+
+mark{
+    background-color: #fae193;
+}
+
+#kawa, #kot{
+    border: 5px solid #ba8b77;
+    border-radius: 14px;
+    width: 340px;
+}
+
+.podpis{
+    font-style: italic;
+    font-size: 12px;
+    color: #555555;
+}
+
+.onas h3{
+    font-weight: normal;
+    font-size: 14px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffcf8;
+    margin-top: 15px;
+}
+
+thead{
+    background-color: #3b2214;
+    color: #f0cfa0;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+th, td{
+    padding: 10px;
+    border-bottom: 1px solid #e6dcd1;
+}
+
+th:first-child, td:first-child{
+    text-align: left;
+}
+
+th:last-child, td:last-child{
+    text-align: right;
+}
+
+td:last-child{
+    color: #b5582e;
+    font-weight: bold;
+}
+
+del{
+    color: #999999;
+    font-weight: normal;
+}
+
+.promocja{
+    background-color: #e8f3e8;
+    border: 1px dashed #3e8e41;
+    border-radius: 6px;
+    padding: 5px 10px;
+    margin: 20px 0;
+    color: #265428;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.zamowienie h3{
+    text-align: right;
+    color: #46733b;
+    font-family: serif;
+}
+
+.zamowienie ol{
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.opinia{
+    background-color: #f9eed2;
+    border-left: 4px solid #c98f1e;
+    padding: 12px 18px;
+    text-align: left;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.autor{
+    text-align: right;
+    font-style: normal;
+    font-size: 12px;
+    color: #555555;
+    margin-bottom: 0;
+}
+
+.godziny1{
+    color: #b5582e;
+    font-weight: bold;
+}
+
+.godziny2{
+    color: #46733b;
+    font-weight: bold;
+}
+
+form{
+    background-color: #fffbf5;
+    border: 1px solid #d9cbbd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+}
+
+label{
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button{
+    display: block;
+    margin: 0 auto;
+    background-color: #b5582e;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer{
+    background-color: #3b2214;
+    color: #f0cfa0;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer h2{
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.stopkamaly{
+    text-align: right;
+    font-size: 10px;
+    text-decoration: underline;
+    margin-bottom: 0;
 }

@@ -16,13 +16,14 @@
         <article class="onas">
             <h2>O nas</h2>
             <p class="malepodlogi">____________________________________________________</p>
-            <p>Jestsmy małą kawiarnią w centrum miasta. Parzymy kawę z ziaren palmowych <br>lokalnie i codziennie pieczemy ciasta według rodzinnych przepisów.</p>
+            <p class="tekstlewy">Jestsmy małą kawiarnią w centrum miasta. Parzymy kawę z ziaren <mark>palmowych</mark> <br>lokalnie i codziennie pieczemy ciasta według rodzinnych przepisów.</p>
             <img id="kawa" src="01.jpeg" alt="expresso">
-            <p>Nasze expresso parzone na zamówienie</p>
+            <p class="podpis">Nasze expresso parzone na zamówienie</p>
             <h3>Wpadnij na chwile rozmowy, nauke albo najlepszą szarlotkę w okolicy</h3>
         </article>
         <section class="menu">
             <h2>Menu</h2>
+            <p class="malepodlogi">____________________________________________________</p>
             <table>
                 <thead>
                     <tr>
@@ -49,19 +50,63 @@
                     </tr>
                 </tbody>
             </table>
+
+            <div class="promocja">
+                <p>Polecamy dziś: sernik z malinami i mała kawa gratis do każdego ciasta.</p>
+            </div>
+
+            <img id="kot" src="02.jpg" alt="kot">
+
+            <div class="zamowienie">
+                <h3>Jak zamówić?</h3>
+                <ol>
+                    <li>Wybierz napój i deser z menu.</li>
+                    <li>Podejdź do lady i złóż zamówienie.</li>
+                    <li>Usiądź przy stoliku, a my przyniesiemy zamówienie.</li>
+                </ol>
+            </div>
         </section>
         <article class="Opinie gosci">
-            
+            <h2>Opinie gości</h2>
+            <p class="malepodlogi">____________________________________________________</p>
+            <div class="opinia">
+                <p>Najlepsza szarlotka, jaką jadłem. Wrócę tu na pewno w przyszłym tygodniu.</p>
+                <p class="autor">Marek, stały gość</p>
+            </div>
         </article>
         <article class="godzinyotwarcia">
-
+            <h2>Godziny otwarcia</h2>
+            <p class="malepodlogi">____________________________________________________</p>
+            <p>Poniedziałek–piątek: <span class="godziny1">8:00–20:00</span></p>
+            <p>Sobota–niedziela: <span class="godziny2">9:00–18:00</span></p>
         </article>
         <article class="rezerwacja">
+            <h2>Zarezerwuj stolik</h2>
+            <p class="malepodlogi">____________________________________________________</p>
+            <form>
+                <label>Imię</label>
+                <input type="text">
 
+                <label>Data</label>
+                <input type="date">
+
+                <label>Liczba osób</label>
+                <select>
+                    <option>1–2 osoby</option>
+                    <option>3–4 osoby</option>
+                    <option>5+ osób</option>
+                </select>
+
+                <label>Uwagi</label>
+                <textarea rows="4"></textarea>
+
+                <button type="submit">ZAREZERWUJ</button>
+            </form>
         </article>
     </main>
     <footer>
         <h2>ul. Kwiatowa 12, Warszawa</h2>
+        <p class="stopkamaly">Strona przykładowa do ćwiczeń</p>
     </footer>
 </body>
 </html>
